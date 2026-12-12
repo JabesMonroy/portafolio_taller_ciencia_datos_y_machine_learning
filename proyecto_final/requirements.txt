@@ -1,0 +1,14 @@
+# En Colab ya viene todo instalado. Para correr fuera de Colab: pip install -r requirements.txt
+# Son las mismas dependencias del repositorio del curso, que el cuaderno usa para bajar el dato.
+pandas>=2.2
+numpy
+scipy
+matplotlib
+scikit-learn
+statsmodels
+requests
+nbformat
+pyarrow
+openpyxl
+pillow
+plotly
