@@ -1,0 +1,2 @@
+streamlit>=1.38    # st.bar_chart(horizontal=True) existe desde la 1.38
+pandas
